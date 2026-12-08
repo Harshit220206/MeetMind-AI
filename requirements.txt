@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+openai-whisper
+torch
+numpy
+pandas
+scikit-learn
+nltk
+spacy
+python-dotenv
+reportlab
+dateparser
+requests
+sentence-transformers
+faiss-cpu
